@@ -1,0 +1,170 @@
+Make correction in Q5 of assignment 2.
+
+"Write a C++ program that gives the largest number using ternary operator among:
+Three Numbers that is if three numbers are taken as input form user.
+Four Numbers that is if Four  numbers are taken as input form user."
+
+
+
+Code of Quiz 5.
+
+for (int i = 6; i >= 1; i--)
+    {
+        for (int j = 1; j <= 6; j++)
+        {
+            if (j == i)
+                cout << 'X';
+            else
+                cout << 'V';
+        }
+        for (int k = 1; k <= 5; k++)
+        {
+            if (6-i==k)
+                cout << 'X';
+            else
+                cout << 'V';
+        }
+        cout << endl;
+    }
+}
+
+
+Dry Run the following code:
+
+
+int main()
+{
+   
+    int value = 9;
+    int x = value;
+    for (int i = 5, j = 5; i > 0; j--)
+    {
+        if (j > 0)
+        {
+            cout << x << "  ";
+            x -= 2;
+        }
+        else
+        {
+            value -= 2;
+            x = value;
+            cout << endl << endl;
+            i -= 1;
+            j = i + 1;
+        }
+    }
+
+
+
+Dry Run the following code and find the output, Then convert code with for loops where while loops are used.
+
+int main()
+{
+    for(int i=1; i<=1000; i++)
+    {
+        int original=i;
+           
+        //1. find number of digits in the number
+        int digits=0;
+        int n = original;
+        while(n>0)
+        {
+            n = n/10;
+            digits++;
+        }
+       
+        //2. separate digits
+        int d;
+        n = original;
+        int sum=0;
+        while (n>0)
+        {
+            d = n%10;
+            n = n/10;            
+            //2.1 take power of digit
+            //2.2 take sum of power of digits
+            int power=1;
+            //power  = pow(d,digits);
+            for(int i=1; i<=digits; i++)
+                power = power * d;
+               
+            sum = sum + power;            
+        }        
+        //compare sum with original number to check armstrong?
+        if (sum==original)
+            cout<<original<<"\t";        
+    }
+   
+    return 0;                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+}
+
+
+
+code following problems and show me your on tomorrow.
+
+1) using for loop write code for reversing a number. your code should be generic.
+2) using for loops write code to find GCD of two numbers.  your code should be generic.
+
+
+
+
+Good
+programming practices/guidelines:
+
+
+ 
+
+
+These are
+some guidelines for beginners:
+
+
+ 
+
+
+1)     
+Use
+comments when and where required. Simple rule use comments after three line or
+at least with a new scope.
+
+
+2)     
+Use
+indentation whenever you enter in a new block
+
+
+3)     
+Avoid
+unnecessary parentheses. Use consistent indentation.
+
+
+4)     
+use
+whitespace for clarity for code.
+
+
+5)     
+Use
+good naming conventions. Use reasonable and understandable names (identifiers)
+for variable and functions
+
+
+6)     
+Initialize
+variables (Specially which are used for some calculations) when declared. Rule
+is that if a variable is used to calculate product initialize it with 1 and if
+a variable is used to calculate sum initialize it with 0. Some of variables can
+also be initialized with some other value.
+
+
+7)     
+Use
+small and understandable instructions or statements
+
+
+8)     
+Always
+print out an appropriate message before taking an input
+
+:)
+
