@@ -1,0 +1,45 @@
+
+string str;
+ str.size();           // string size
+ str.length();
+ sizeof(str);
+
+char ch;
+
+int len=strlen(ch);   // character length
+sizeof(ch);
+
+
+
+
+int myNumbers[5] = {10, 20, 30, 40, 50};
+int getArrayLength = sizeof(myNumbers) / sizeof(int);
+cout << getArrayLength;
+
+Result:
+
+5
+
+
+
+
+Instead of writing:
+
+int myNumbers[5] = {10, 20, 30, 40, 50};
+for (int i = 0; i < 5; i++) {
+  cout << myNumbers[i] << "\n";
+}
+It is better to write:
+
+Example
+int myNumbers[5] = {10, 20, 30, 40, 50};
+for (int i = 0; i < sizeof(myNumbers) / sizeof(int); i++) {
+  cout << myNumbers[i] << "\n";
+}
+
+
+int myNumbers[5] = {10, 20, 30, 40, 50};
+cout << sizeof(myNumbers);
+Result:
+
+20
