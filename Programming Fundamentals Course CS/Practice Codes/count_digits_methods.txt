@@ -1,0 +1,85 @@
+Why do we divide by 10 to count digits?
+
+In our number system (decimal), each digit represents a power of 10.
+
+Example:
+
+538 = 5 × 10^2 + 3 × 10^1 + 8 × 10^0
+
+So, if you keep dividing a number by 10, you are removing the last digit
+each time.
+
+Count how many times you can divide until the number becomes 0 → that
+count is the number of digits.
+
+Example: n = 538
+
+538 / 10 = 53 (1 digit removed) 53 / 10 = 5 (another digit removed) 5 /
+10 = 0 (last digit removed)
+
+Total steps = 3 → so the number has 3 digits.
+
+  ---------------------------------
+  🔹 C++ Programs to Count Digits
+  ---------------------------------
+
+Method 1: Using Division by 10 (Loop)
+
+#include using namespace std;
+
+int countDigitsLoop(int n) { int count = 0; if (n == 0) return 1; //
+Special case: 0 has 1 digit if (n < 0) n = -n; // Handle negative
+numbers while (n > 0) { n = n / 10; // remove last digit count++; }
+return count; }
+
+int main() { int num; cout << “Enter number:”; cin >> num; cout <<
+“Digits =” << countDigitsLoop(num) << endl; }
+
+  -----------------------------------------
+  Method 2: Using Logarithm
+  -----------------------------------------
+  Mathematical formula: digits(n) =
+  floor(log10(n)) + 1
+
+  #include #include using namespace std;
+
+  int countDigitsLog(int n) { if (n == 0)
+  return 1; // log10(0) is undefined return
+  (int)log10(abs(n)) + 1; }
+
+  int main() { int num; cout << “Enter
+  number:”; cin >> num; cout << “Digits =”
+  << countDigitsLog(num) << endl; }
+  -----------------------------------------
+
+Method 3: Using String Conversion
+
+#include #include using namespace std;
+
+int countDigitsString(int n) { string s = to_string(abs(n)); return
+s.size(); }
+
+int main() { int num; cout << “Enter number:”; cin >> num; cout <<
+“Digits =” << countDigitsString(num) << endl; }
+
+  -----------------------------------------
+  Method 4: Using Recursion
+  -----------------------------------------
+  #include using namespace std;
+
+  int countDigitsRec(int n) { if (n < 0) n
+  = -n; // handle negative if (n < 10)
+  return 1; // base case return 1 +
+  countDigitsRec(n / 10); }
+
+  int main() { int num; cout << “Enter
+  number:”; cin >> num; cout << “Digits =”
+  << countDigitsRec(num) << endl; }
+  -----------------------------------------
+
+✅ Summary: 4 Methods to Count Digits
+
+1.  Loop with division
+2.  Using logarithm
+3.  String conversion
+4.  Recursion
