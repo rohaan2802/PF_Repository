@@ -1,0 +1,6 @@
+title: Programming Fundamentals – Semester 1 (C++)
+description: Complete first-semester Programming Fundamentals (C++) course and lab material – FAST-NUCES
+theme: jekyll-theme-cayman
+exclude:
+  - "Programming Fundamentals Course CS"
+  - "Programming Fundamentals Lab"
