@@ -1,0 +1,34 @@
+Great question! The difference between using #include <iostream> and #include "iostream" relates to how the C++ compiler searches for header files.
+
+1. #include <...> (Angle Brackets):
+When you use angle brackets #include <iostream>, you are telling the compiler to look for the header file in the standard system directories or compiler-defined include paths. These directories contain the standard C++ library headers, such as <iostream>, <string>, <iomanip>, etc. These are part of the C++ Standard Library.
+
+For example:
+
+cpp
+Copy code
+#include <iostream>
+#include <iomanip>
+How It Works:
+System Path Lookup: The compiler first looks in the system directories (where standard library headers are installed). It knows where these headers are located, so it searches for the file in the appropriate locations.
+Standard Headers: This is primarily used for standard library headers (like <iostream>, <string>, and <iomanip>), or for headers from third-party libraries that have been properly installed and are part of the system or project include paths.
+2. #include "..." (Quotes):
+When you use double quotes #include "file.h", the compiler looks for the header file in the current directory first (or in the directory relative to where your source file is), and then it looks in the system include directories if it doesn’t find the file in the current directory.
+
+For example:
+
+cpp
+Copy code
+#include "myheader.h"
+How It Works:
+Local Path Lookup: The compiler first looks in the current directory (the directory where your source code resides). This is typically used for user-defined header files (headers you've created for your project).
+Fallback to System Path: If the file is not found in the current directory, the compiler may then look in the standard include paths (depending on the compiler).
+Why Do We Use <iostream> and Not "iostream"?
+The header files for the C++ Standard Library (like iostream, iomanip, string, etc.) are part of the system's standard library and are located in the compiler’s predefined directories. Therefore, you use #include <iostream> to tell the compiler to search for them in those system directories, not in the current working directory.
+
+<iostream> is a system header that belongs to the C++ Standard Library, and it’s installed in a standard location that the compiler is aware of.
+"iostream" would tell the compiler to look for iostream in the current directory (which almost never contains the Standard Library files), and if it doesn't find it, it might check system directories (but it's bad practice and can lead to confusion).
+Summary:
+#include <iostream> is used for standard library headers or system headers, as it tells the compiler to look in the standard library paths.
+#include "myheader.h" is used for user-defined or local project headers, as it instructs the compiler to search in the current or specified project directories.
+For system headers like iostream, using <...> ensures the compiler looks in the correct place for those standard files.

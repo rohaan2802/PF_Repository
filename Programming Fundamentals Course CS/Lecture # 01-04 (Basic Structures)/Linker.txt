@@ -1,0 +1,15 @@
+In a C++ project, the linking step is performed after the compiler compiles the source code into object files (*. obj). The linker ( link.exe ) combines the object files into a single executable file. Linker options can be set inside or outside of Visual Studio.
+
+In C++, a linker is a tool that is responsible for resolving external references and combining multiple source files into a single executable or library. When building a C++ program, the linker is typically invoked by the compiler, and it operates by scanning the source files and object files generated during compilation to identify references to external functions or symbols. The linker then resolves these references by searching for the corresponding symbols in libraries, and if found, adds the library to the final executable or library. The linker is a critical component of the C++ build process, as it ensures that the final executable is correctly linked and can access all the necessary resources.
+
+Linking means creating a single executable file from several multiple object files. In this step, it is common that the linker will complain about undefined functions which are commonly main themselves.
+
+
+Words or phrases that link words, phrases, sentences, concepts, or paragraphs are known as linkers. Connectors and linking words are other terms for linkers. In English, for example, the three primary linkers are and, because, and but.
+
+What is a Linker? A linker is an important utility program that takes the object files, produced by the assembler and compiler, and other code to join them into a single executable file. There are two types of linkers, dynamic and linkage.
+
+
+The C++ linker produces the output executable or library of your project from your C++ object files. RAD Studio can generate C++ object files from both Delphi and C++ projects.
+
+The loader is the program of the operating system which loads the executable from the disk into the primary memory(RAM) for execution. It allocates the memory space to the executable module in the main memory and then transfers control to the beginning instruction of the program.
