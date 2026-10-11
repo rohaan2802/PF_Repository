@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+int main() {
+    char ch;
+    cin >> ch;
+    switch (ch)
+    {
+    case 'A' |'a':
+    {
+        cout << "\n\nHi A\n\n";
+    }
+    break;
+    case 'B'|'b':
+    {
+        cout << "\n\nHI B\n\n";
+    }
+    break;
+    case 'C'|'c':
+    {
+        cout << "\n\nHI C\n\n";
+    }
+    break;
+    default:
+    {
+        cout << "\n\nINVALID INPUT\n\n";
+    }
+    }
+
+    return 0;
+}

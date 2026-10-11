@@ -1,0 +1,20 @@
+#include<iostream>
+#include<cstring>
+using namespace std;
+
+
+
+
+
+
+int main()
+{
+	int disc = 2;
+	int from = 4;
+	int to = disc | from;
+
+	cout << to << " ";     // To get Binnary 
+
+	
+	
+}
