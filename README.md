@@ -15,10 +15,32 @@
 
 ---
 
+## Live Links
+
+| What | Link |
+|------|------|
+| Repository | [https://github.com/rohaan2802/PF-Semester-1](https://github.com/rohaan2802/PF-Semester-1) |
+| Website (GitHub Pages) | [https://rohaan2802.github.io/PF-Semester-1/](https://rohaan2802.github.io/PF-Semester-1/) |
+| Releases page | [https://github.com/rohaan2802/PF-Semester-1/releases](https://github.com/rohaan2802/PF-Semester-1/releases) |
+| Release v1.0 – Semester 1 Complete Archive | [https://github.com/rohaan2802/PF-Semester-1/releases/tag/v1.0](https://github.com/rohaan2802/PF-Semester-1/releases/tag/v1.0) |
+| Download: 50 Practice Problems in C++ (video, ~822 MB) | [50-Practice-Problems-in-CPP-Basics.mkv](https://github.com/rohaan2802/PF-Semester-1/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
+| Download: Student Resources – All PF Course Material (~258 MB) | [Student-Resources-All-PF-Course-Material.zip](https://github.com/rohaan2802/PF-Semester-1/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
+| Download whole repository (ZIP) | [main.zip](https://github.com/rohaan2802/PF-Semester-1/archive/refs/heads/main.zip) |
+| Course folder | [Programming Fundamentals Course CS](https://github.com/rohaan2802/PF-Semester-1/tree/main/Programming%20Fundamentals%20Course%20CS) |
+| Lab folder | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF-Semester-1/tree/main/Programming%20Fundamentals%20Lab) |
+| Final project folder | [KarachiStockMarket_PF](https://github.com/rohaan2802/PF-Semester-1/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF) |
+| Final project (standalone repo) | [rohaan2802/KarachiStockMarket_PF](https://github.com/rohaan2802/KarachiStockMarket_PF) |
+| Course outline notes | [docs/COURSE_OUTLINE.md](docs/COURSE_OUTLINE.md) |
+| Issues / suggestions | [https://github.com/rohaan2802/PF-Semester-1/issues](https://github.com/rohaan2802/PF-Semester-1/issues) |
+| Commit history | [https://github.com/rohaan2802/PF-Semester-1/commits/main](https://github.com/rohaan2802/PF-Semester-1/commits/main) |
+| Author profile | [github.com/rohaan2802](https://github.com/rohaan2802) |
+
+---
+
 ## Table of Contents
 
-1. [Overview](#overview)
-2. [Live Links](#live-links)
+1. [Live Links](#live-links)
+2. [Overview](#overview)
 3. [What's Inside](#whats-inside)
 4. [Course Breakdown – Lectures 1 to 35](#course-breakdown--lectures-1-to-35)
 5. [Lab Breakdown – Labs 1 to 14](#lab-breakdown--labs-1-to-14)
@@ -50,28 +72,6 @@ It covers:
 - **Practice codes** – small programs I wrote while learning loops, arrays, strings and functions
 
 > Course: **CS1002 – Programming Fundamentals** · Lab: **CL1002 – Programming Fundamentals Lab** · Language: **C++**
-
----
-
-## Live Links
-
-| What | Link |
-|------|------|
-| Repository | [https://github.com/rohaan2802/PF-Semester-1](https://github.com/rohaan2802/PF-Semester-1) |
-| Website (GitHub Pages) | [https://rohaan2802.github.io/PF-Semester-1/](https://rohaan2802.github.io/PF-Semester-1/) |
-| Releases page | [https://github.com/rohaan2802/PF-Semester-1/releases](https://github.com/rohaan2802/PF-Semester-1/releases) |
-| Release v1.0 – Semester 1 Complete Archive | [https://github.com/rohaan2802/PF-Semester-1/releases/tag/v1.0](https://github.com/rohaan2802/PF-Semester-1/releases/tag/v1.0) |
-| Download: 50 Practice Problems in C++ (video, ~822 MB) | [50-Practice-Problems-in-CPP-Basics.mkv](https://github.com/rohaan2802/PF-Semester-1/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
-| Download: Student Resources – All PF Course Material (~258 MB) | [Student-Resources-All-PF-Course-Material.zip](https://github.com/rohaan2802/PF-Semester-1/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
-| Download whole repository (ZIP) | [main.zip](https://github.com/rohaan2802/PF-Semester-1/archive/refs/heads/main.zip) |
-| Course folder | [Programming Fundamentals Course CS](https://github.com/rohaan2802/PF-Semester-1/tree/main/Programming%20Fundamentals%20Course%20CS) |
-| Lab folder | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF-Semester-1/tree/main/Programming%20Fundamentals%20Lab) |
-| Final project folder | [KarachiStockMarket_PF](https://github.com/rohaan2802/PF-Semester-1/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF) |
-| Final project (standalone repo) | [rohaan2802/KarachiStockMarket_PF](https://github.com/rohaan2802/KarachiStockMarket_PF) |
-| Course outline notes | [docs/COURSE_OUTLINE.md](docs/COURSE_OUTLINE.md) |
-| Issues / suggestions | [https://github.com/rohaan2802/PF-Semester-1/issues](https://github.com/rohaan2802/PF-Semester-1/issues) |
-| Commit history | [https://github.com/rohaan2802/PF-Semester-1/commits/main](https://github.com/rohaan2802/PF-Semester-1/commits/main) |
-| Author profile | [github.com/rohaan2802](https://github.com/rohaan2802) |
 
 ---
 
