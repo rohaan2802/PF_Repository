@@ -1,0 +1,54 @@
+In statically typed languages, the compiler catches type-related errors before the program runs leading to more reliable code. On the other hand, dynamically typed languages detect type issues at runtime, which might lead to unexpected type errors or behavior during execution.
+
+
+Here are examples of statically typed and dynamically typed programming languages:
+
+Statically Typed Languages:
+In statically typed languages, the type of a variable is known at compile time and must be explicitly declared. The type cannot change once declared.
+
+C:
+Example: int x = 10;
+C++:
+Example: double pi = 3.14;
+Java:
+Example: String name = "Alice";
+C#:
+Example: bool isOpen = true;
+Rust:
+Example: let x: i32 = 5;
+Go:
+Example: var y int = 20;
+Scala:
+Example: val z: Int = 50;
+Swift:
+Example: var greeting: String = "Hello";
+Kotlin:
+Example: val age: Int = 25;
+TypeScript (a statically typed superset of JavaScript):
+Example: let isValid: boolean = true;
+Dynamically Typed Languages:
+In dynamically typed languages, the type of a variable is determined at runtime, and variables do not need to be explicitly declared with a type.
+
+Python:
+Example: x = 10
+JavaScript:
+Example: let name = "Alice";
+Ruby:
+Example: age = 25
+PHP:
+Example: $x = "hello";
+Perl:
+Example: $name = "John";
+Lua:
+Example: x = 42
+Erlang:
+Example: X = 5.5
+R:
+Example: y = "text"
+Julia:
+Example: z = 10.5
+Scheme:
+Example: (define x 10)
+Key Differences:
+Statically Typed Languages: Variables must be declared with a type, and types are checked at compile-time, which helps catch type errors early but can require more explicit type definitions.
+Dynamically Typed Languages: Variables can be assigned values without declaring a type. This offers flexibility, but type errors may only appear during runtime.
