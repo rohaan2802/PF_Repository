@@ -235,3 +235,39 @@ section h2{font-size:clamp(1.4rem,1rem + 2vw,2.6rem)}
 @media (min-width:1920px){:root{--maxw:1440px}}
 @media (min-width:2560px){:root{--maxw:1760px}}
 @media (min-width:3840px){:root{--maxw:2400px}}
+/* Light theme: maximum clarity */
+:root:not([data-theme="dark"]){--bg:#ffffff;--surface:#f3f4f6;--surface-2:#e5e7eb;--text:#000000;--muted:#111827;--border:#4b5563;--primary:#102a6b;--primary-hover:#0a1d4d;--link:#102a6b;--accent:#000000;--shadow:0 2px 4px rgba(0,0,0,.18),0 8px 22px rgba(0,0,0,.14)}
+:root:not([data-theme="dark"]) body{font-weight:500;font-size:clamp(17px,.95rem + .3vw,21px);color:#000}
+:root:not([data-theme="dark"]) h1,:root:not([data-theme="dark"]) h2,:root:not([data-theme="dark"]) h3,:root:not([data-theme="dark"]) h4{font-weight:800;color:#000}
+:root:not([data-theme="dark"]) p,:root:not([data-theme="dark"]) li,:root:not([data-theme="dark"]) small,:root:not([data-theme="dark"]) figcaption,:root:not([data-theme="dark"]) figcaption span,:root:not([data-theme="dark"]) .meta,:root:not([data-theme="dark"]) .stat span,:root:not([data-theme="dark"]) .lead,:root:not([data-theme="dark"]) footer{color:#0a0a0a}
+:root:not([data-theme="dark"]) .hero{background:#ffffff;border-bottom:2px solid #4b5563}
+:root:not([data-theme="dark"]) .nav{background:#ffffff;border-bottom:2px solid #1f2937;backdrop-filter:none;-webkit-backdrop-filter:none}
+:root:not([data-theme="dark"]) .nav-links a{color:#000;font-weight:700}
+:root:not([data-theme="dark"]) .nav-links a.active{color:#fff;background:#102a6b}
+:root:not([data-theme="dark"]) .nav-links{background:#ffffff}
+:root:not([data-theme="dark"]) .card,:root:not([data-theme="dark"]) .stat,:root:not([data-theme="dark"]) details.acc,:root:not([data-theme="dark"]) .shot,:root:not([data-theme="dark"]) pre.tree,:root:not([data-theme="dark"]) table,:root:not([data-theme="dark"]) .search,:root:not([data-theme="dark"]) .chip,:root:not([data-theme="dark"]) .icon-btn{border:2px solid #4b5563}
+:root:not([data-theme="dark"]) th,:root:not([data-theme="dark"]) td{border-color:#4b5563;color:#000}
+:root:not([data-theme="dark"]) th{background:#e5e7eb;font-weight:800}
+:root:not([data-theme="dark"]) .stat b{color:#102a6b;font-weight:800}
+:root:not([data-theme="dark"]) .stat span{font-weight:700}
+:root:not([data-theme="dark"]) a:not(.btn):not(.link-card):not(.brand):not(.skip):not(.nav-links a){color:#102a6b;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+:root:not([data-theme="dark"]) .link-card b,:root:not([data-theme="dark"]) .link-card strong,:root:not([data-theme="dark"]) .link-card h3{color:#102a6b}
+:root:not([data-theme="dark"]) .btn{font-weight:800;border-width:2px;border-style:solid}
+:root:not([data-theme="dark"]) .btn-primary{background:#102a6b;border-color:#000;color:#fff}
+:root:not([data-theme="dark"]) .btn-primary:hover{background:#0a1d4d}
+:root:not([data-theme="dark"]) .btn-ghost{background:#fff;border-color:#102a6b;color:#102a6b}
+:root:not([data-theme="dark"]) .chip{color:#000;font-weight:700;background:#fff}
+:root:not([data-theme="dark"]) .chip[aria-pressed="true"]{color:#fff;background:#102a6b;border-color:#000}
+:root:not([data-theme="dark"]) .tag,:root:not([data-theme="dark"]) .eyebrow{color:#000;background:#fff;border:2px solid #1f2937;font-weight:800}
+:root:not([data-theme="dark"]) details.acc summary{color:#000;font-weight:800}
+:root:not([data-theme="dark"]) details.acc summary .num{background:#102a6b;color:#fff}
+:root:not([data-theme="dark"]) .search input{color:#000;font-weight:500}
+:root:not([data-theme="dark"]) .search input::placeholder{color:#1f2937}
+:root:not([data-theme="dark"]) .link-card .ico,:root:not([data-theme="dark"]) .ico{color:#102a6b;background:#fff;border:2px solid #4b5563}
+:root:not([data-theme="dark"]) svg{stroke-width:2.4}
+:root:not([data-theme="dark"]) .badges img{filter:contrast(1.15) saturate(1.1)}
+:root:not([data-theme="dark"]) .shot .thumb{border-bottom:2px solid #1f2937}
+:root:not([data-theme="dark"]) .shot img{outline:2px solid #1f2937;outline-offset:-2px}
+:root:not([data-theme="dark"]) footer{border-top:2px solid #4b5563}
+:root:not([data-theme="dark"]) .brand{color:#000}
+:root:not([data-theme="dark"]) .brand-logo{background:#102a6b;color:#fff}
