@@ -4,11 +4,11 @@
 
 **My complete first-semester BS Computer Science collection for Programming Fundamentals (CS1002) – course and lab – at FAST-NUCES, Fall 2022.**
 
-[![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/rohaan2802/PF_Semester_1)
-[![Semester](https://img.shields.io/badge/Semester-1st-blueviolet?style=for-the-badge)](https://github.com/rohaan2802/PF_Semester_1)
-[![University](https://img.shields.io/badge/FAST--NUCES-Fall%202022-darkgreen?style=for-the-badge)](https://github.com/rohaan2802/PF_Semester_1)
-[![Release](https://img.shields.io/github/v/release/rohaan2802/PF_Semester_1?style=for-the-badge)](https://github.com/rohaan2802/PF_Semester_1/releases/tag/v1.0)
-[![Repo Size](https://img.shields.io/github/repo-size/rohaan2802/PF_Semester_1?style=for-the-badge)](https://github.com/rohaan2802/PF_Semester_1)
+[![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/rohaan2802/PF_Repository)
+[![Semester](https://img.shields.io/badge/Semester-1st-blueviolet?style=for-the-badge)](https://github.com/rohaan2802/PF_Repository)
+[![University](https://img.shields.io/badge/FAST--NUCES-Fall%202022-darkgreen?style=for-the-badge)](https://github.com/rohaan2802/PF_Repository)
+[![Release](https://img.shields.io/github/v/release/rohaan2802/PF_Repository?style=for-the-badge)](https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0)
+[![Repo Size](https://img.shields.io/github/repo-size/rohaan2802/PF_Repository?style=for-the-badge)](https://github.com/rohaan2802/PF_Repository)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 </div>
@@ -19,16 +19,16 @@
 
 | What | Link |
 |------|------|
-| Repository | [https://github.com/rohaan2802/PF_Semester_1](https://github.com/rohaan2802/PF_Semester_1) |
-| Website (GitHub Pages) | [https://rohaan2802.github.io/PF_Semester_1/](https://rohaan2802.github.io/PF_Semester_1/) |
-| Releases page | [https://github.com/rohaan2802/PF_Semester_1/releases](https://github.com/rohaan2802/PF_Semester_1/releases) |
-| Release v1.0 – Semester 1 Complete Archive | [https://github.com/rohaan2802/PF_Semester_1/releases/tag/v1.0](https://github.com/rohaan2802/PF_Semester_1/releases/tag/v1.0) |
-| Download: 50 Practice Problems in C++ (video, ~822 MB) | [50-Practice-Problems-in-CPP-Basics.mkv](https://github.com/rohaan2802/PF_Semester_1/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
-| Download: Student Resources – All PF Course Material (~258 MB) | [Student-Resources-All-PF-Course-Material.zip](https://github.com/rohaan2802/PF_Semester_1/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
-| Download whole repository (ZIP) | [main.zip](https://github.com/rohaan2802/PF_Semester_1/archive/refs/heads/main.zip) |
-| Course folder | [Programming Fundamentals Course CS](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS) |
-| Lab folder | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab) |
-| Final project folder | [KarachiStockMarket_PF](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF) |
+| Repository | [https://github.com/rohaan2802/PF_Repository](https://github.com/rohaan2802/PF_Repository) |
+| Website (GitHub Pages) | [https://rohaan2802.github.io/PF_Repository/](https://rohaan2802.github.io/PF_Repository/) |
+| Releases page | [https://github.com/rohaan2802/PF_Repository/releases](https://github.com/rohaan2802/PF_Repository/releases) |
+| Release v1.0 – Semester 1 Complete Archive | [https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0](https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0) |
+| Download: 50 Practice Problems in C++ (video, ~822 MB) | [50-Practice-Problems-in-CPP-Basics.mkv](https://github.com/rohaan2802/PF_Repository/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
+| Download: Student Resources – All PF Course Material (~258 MB) | [Student-Resources-All-PF-Course-Material.zip](https://github.com/rohaan2802/PF_Repository/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
+| Download whole repository (ZIP) | [main.zip](https://github.com/rohaan2802/PF_Repository/archive/refs/heads/main.zip) |
+| Course folder | [Programming Fundamentals Course CS](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS) |
+| Lab folder | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab) |
+| Final project folder | [KarachiStockMarket_PF](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF) |
 | Final project (standalone repo) | [rohaan2802/KarachiStockMarket_PF](https://github.com/rohaan2802/KarachiStockMarket_PF) |
 | Course outline notes | [docs/COURSE_OUTLINE.md](docs/COURSE_OUTLINE.md) |
 
@@ -77,14 +77,14 @@ It covers:
 | Section | Folder | Contents |
 |---------|--------|----------|
 | Lectures | `Lecture # 01-04 ...` to `Lecture # 32-35 ...` | Slides (PDF), notes (TXT), board photos, example code |
-| Assignments | [Assignments](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Assignments) | Assignment 1–6 statements and solutions |
-| Home Works | [Home_Works](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Home_Works) | Home Work 1–17 |
-| Quizzes | [Quizes](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Quizes) | Quiz 1–6 with solutions |
-| Exams | [Exams](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Exams) | Sessional 1 & 2, Final, past papers |
-| Final Project | [Final Project](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project) | Karachi Stock Market (C++) |
-| Books | [PF Book](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/PF%20Book) | 8 C++ text and reference books |
-| Practice | [Practice Codes](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Practice%20Codes) | My practice programs, dry-run sheets, Visual Studio project |
-| Labs | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab) | Lab 01–14, lab quiz, lab final |
+| Assignments | [Assignments](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Assignments) | Assignment 1–6 statements and solutions |
+| Home Works | [Home_Works](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Home_Works) | Home Work 1–17 |
+| Quizzes | [Quizes](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Quizes) | Quiz 1–6 with solutions |
+| Exams | [Exams](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Exams) | Sessional 1 & 2, Final, past papers |
+| Final Project | [Final Project](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project) | Karachi Stock Market (C++) |
+| Books | [PF Book](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/PF%20Book) | 8 C++ text and reference books |
+| Practice | [Practice Codes](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Practice%20Codes) | My practice programs, dry-run sheets, Visual Studio project |
+| Labs | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab) | Lab 01–14, lab quiz, lab final |
 
 ---
 
@@ -92,18 +92,18 @@ It covers:
 
 | Lectures | Folder | Topics |
 |----------|--------|--------|
-| 01-04 | [Lecture # 01-04 (Basic Structures)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2001-04%20%28Basic%20Structures%29) | Introduction to computers, program development and design, problem solving, algorithms, flowcharts, first C++ programs, `namespace std`, linker and compilation notes, class photos of board work |
-| 05 | [Lecture # 05 (Data Types)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2005%20%28Data%20Types%29) | Primitive data types, variables, constants, arithmetic operators and strings |
-| 06 | [Lecture # 06 (Input-output and Operators)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2006%20%28Input-output%20and%20Operators%29) | `cin` / `cout`, assignment and compound operators |
-| 07-08 | [Lecture # 07-08 (Type_Casting)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2007-08%20%28Type_Casting%29) | Format manipulators (`setw`, `setprecision`), implicit and explicit type casting |
-| 09 | [Lecture # 09 (Relational & Logical Operators)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2009%20%28Relational%20%26%20Logical%20Operators%29) | Relational, logical and bitwise operators |
-| 10-12 | [Lecture # 10-12 (Control Structures)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2010-12%20%28Control%20Structures%29) | `if`, `if-else`, nested ifs, `switch`, introduction to repetition |
-| 13-18 | [Lecture # 13-18 ( Loops & Increment Operator)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2013-18%20%28%20Loops%20%26%20Increment%20Operator%29) | `for`, `while`, `do-while`, nested loops, increment/decrement, number systems, memory map and negative numbers |
-| 19-21 | [Lecture # 19-21 (Functions)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2019-21%20%28Functions%29) | Functions, prototypes, pass by value / reference, intro to arrays and sorting |
-| 22-27 | [Lecture # 22-27 (Arrays)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2022-27%20%28Arrays%29) | 1D arrays, parallel arrays, searching and sorting, arrays with functions, 2D arrays, character arrays |
-| 28 | [Lecture # 28 (File Handling)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2028%20%28File%20Handling%29) | `ifstream` / `ofstream`, reading and writing text files |
-| 29-31 | [Lecture # 29-31 (Pointers)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2029-31%20%28Pointers%29) | Pointers, pointer arithmetic, dynamic memory allocation (`new` / `delete`), recursion |
-| 32-35 | [Lecture # 32-35 (Number Systems & Memory Mapping)](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2032-35%20%28Number%20Systems%20%26%20Memory%20Mapping%29) | Binary/octal/hex conversions, memory map, addresses, two's complement |
+| 01-04 | [Lecture # 01-04 (Basic Structures)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2001-04%20%28Basic%20Structures%29) | Introduction to computers, program development and design, problem solving, algorithms, flowcharts, first C++ programs, `namespace std`, linker and compilation notes, class photos of board work |
+| 05 | [Lecture # 05 (Data Types)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2005%20%28Data%20Types%29) | Primitive data types, variables, constants, arithmetic operators and strings |
+| 06 | [Lecture # 06 (Input-output and Operators)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2006%20%28Input-output%20and%20Operators%29) | `cin` / `cout`, assignment and compound operators |
+| 07-08 | [Lecture # 07-08 (Type_Casting)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2007-08%20%28Type_Casting%29) | Format manipulators (`setw`, `setprecision`), implicit and explicit type casting |
+| 09 | [Lecture # 09 (Relational & Logical Operators)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2009%20%28Relational%20%26%20Logical%20Operators%29) | Relational, logical and bitwise operators |
+| 10-12 | [Lecture # 10-12 (Control Structures)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2010-12%20%28Control%20Structures%29) | `if`, `if-else`, nested ifs, `switch`, introduction to repetition |
+| 13-18 | [Lecture # 13-18 ( Loops & Increment Operator)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2013-18%20%28%20Loops%20%26%20Increment%20Operator%29) | `for`, `while`, `do-while`, nested loops, increment/decrement, number systems, memory map and negative numbers |
+| 19-21 | [Lecture # 19-21 (Functions)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2019-21%20%28Functions%29) | Functions, prototypes, pass by value / reference, intro to arrays and sorting |
+| 22-27 | [Lecture # 22-27 (Arrays)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2022-27%20%28Arrays%29) | 1D arrays, parallel arrays, searching and sorting, arrays with functions, 2D arrays, character arrays |
+| 28 | [Lecture # 28 (File Handling)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2028%20%28File%20Handling%29) | `ifstream` / `ofstream`, reading and writing text files |
+| 29-31 | [Lecture # 29-31 (Pointers)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2029-31%20%28Pointers%29) | Pointers, pointer arithmetic, dynamic memory allocation (`new` / `delete`), recursion |
+| 32-35 | [Lecture # 32-35 (Number Systems & Memory Mapping)](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Lecture%20%23%2032-35%20%28Number%20Systems%20%26%20Memory%20Mapping%29) | Binary/octal/hex conversions, memory map, addresses, two's complement |
 
 A more detailed week-by-week write-up is in [docs/COURSE_OUTLINE.md](docs/COURSE_OUTLINE.md).
 
@@ -113,22 +113,22 @@ A more detailed week-by-week write-up is in [docs/COURSE_OUTLINE.md](docs/COURSE
 
 | Lab | Topic |
 |-----|-------|
-| [Lab 01](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2001) | Setting up the environment + practice task |
-| [Lab 02](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2002) | Playing with Dev-C++ |
-| [Lab 03](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2003) | Basic programs in C++ |
-| [Lab 04](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2004) | Console I/O and type casting |
-| [Lab 05](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2005) | Flow control structures |
-| [Lab 06](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2006) | Flow control structures (more practice) |
-| [Lab 07](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2007) | Repetition and flow control |
-| [Lab 08](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2008) | Repetition control structures |
-| [Lab 09](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2009) | Types, values, addresses and storage |
-| [Lab 10](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2010) | Nested repetition structures |
-| [Lab 11](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2011) | Arrays |
-| [Lab 12](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2012) | Character arrays |
-| [Lab 13](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2013) | Debugging in Dev-C++ |
-| [Lab 14](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2014) | Functions |
-| [Lab Quiz](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/LAB%20QUIZ) | Lab quiz 2 with solution |
-| [Lab Final](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Lab/PF%20LAB%20FINAL%20EXAM) | Lab final exam (retake paper) |
+| [Lab 01](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2001) | Setting up the environment + practice task |
+| [Lab 02](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2002) | Playing with Dev-C++ |
+| [Lab 03](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2003) | Basic programs in C++ |
+| [Lab 04](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2004) | Console I/O and type casting |
+| [Lab 05](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2005) | Flow control structures |
+| [Lab 06](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2006) | Flow control structures (more practice) |
+| [Lab 07](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2007) | Repetition and flow control |
+| [Lab 08](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2008) | Repetition control structures |
+| [Lab 09](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2009) | Types, values, addresses and storage |
+| [Lab 10](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2010) | Nested repetition structures |
+| [Lab 11](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2011) | Arrays |
+| [Lab 12](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2012) | Character arrays |
+| [Lab 13](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2013) | Debugging in Dev-C++ |
+| [Lab 14](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20%23%2014) | Functions |
+| [Lab Quiz](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/LAB%20QUIZ) | Lab quiz 2 with solution |
+| [Lab Final](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab/PF%20LAB%20FINAL%20EXAM) | Lab final exam (retake paper) |
 
 ---
 
@@ -140,7 +140,7 @@ A more detailed week-by-week write-up is in [docs/COURSE_OUTLINE.md](docs/COURSE
 - **Sessional 1** – paper + three different solutions.
 - **Sessional 2** – paper + two solutions.
 - **Final Exam** – Fall 2022 final paper solution and course final solution.
-- **Past Papers** – [PF_Past_Papers.zip](https://github.com/rohaan2802/PF_Semester_1/blob/main/Programming%20Fundamentals%20Course%20CS/Exams/PF_Past_Papers.zip).
+- **Past Papers** – [PF_Past_Papers.zip](https://github.com/rohaan2802/PF_Repository/blob/main/Programming%20Fundamentals%20Course%20CS/Exams/PF_Past_Papers.zip).
 
 ---
 
@@ -156,7 +156,7 @@ Features:
 - 15% daily price cap, input validation (invalid symbol, insufficient balance)
 - Companies loaded from `companies.txt`, portfolio saved to `portfolio.txt`
 
-Files: [Project.pdf](https://github.com/rohaan2802/PF_Semester_1/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/Project.pdf) · [Self-evaluation sheet](https://github.com/rohaan2802/PF_Semester_1/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/Project-self-evaluation-sheet.pdf) · [Source code](https://github.com/rohaan2802/PF_Semester_1/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/22i-2327_A_Project.cpp) · [Project README](https://github.com/rohaan2802/PF_Semester_1/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/README.md)
+Files: [Project.pdf](https://github.com/rohaan2802/PF_Repository/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/Project.pdf) · [Self-evaluation sheet](https://github.com/rohaan2802/PF_Repository/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/Project-self-evaluation-sheet.pdf) · [Source code](https://github.com/rohaan2802/PF_Repository/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/22i-2327_A_Project.cpp) · [Project README](https://github.com/rohaan2802/PF_Repository/blob/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF/README.md)
 
 The project's own commit history is kept in `KarachiStockMarket_PF-git-history.zip` inside the project folder, and the project also lives in its own repo: [rohaan2802/KarachiStockMarket_PF](https://github.com/rohaan2802/KarachiStockMarket_PF).
 
@@ -164,7 +164,7 @@ The project's own commit history is kept in `KarachiStockMarket_PF-git-history.z
 
 ## Books and Practice Material
 
-**Books** (in [PF Book](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/PF%20Book)):
+**Books** (in [PF Book](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/PF%20Book)):
 
 | Book | Author |
 |------|--------|
@@ -177,25 +177,25 @@ The project's own commit history is kept in `KarachiStockMarket_PF-git-history.z
 | Book-1-CPP | – |
 | FAST Student Handbook 2022 | FAST-NUCES |
 
-**Practice Codes** (in [Practice Codes](https://github.com/rohaan2802/PF_Semester_1/tree/main/Programming%20Fundamentals%20Course%20CS/Practice%20Codes)): task programs (`task1.cpp` … `Task 6.cpp`), array/string programs, matrix input, largest / second-largest number, swapping, dry-run question sheets, loop exercises, and a small Visual Studio solution (`PRCTC`) kept as-is with its build files.
+**Practice Codes** (in [Practice Codes](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Practice%20Codes)): task programs (`task1.cpp` … `Task 6.cpp`), array/string programs, matrix input, largest / second-largest number, swapping, dry-run question sheets, loop exercises, and a small Visual Studio solution (`PRCTC`) kept as-is with its build files.
 
 ---
 
 ## Large Files (Release Downloads)
 
-GitHub does not allow files bigger than 100 MB inside a repository, so two files are attached to the **[v1.0 – Semester 1 Complete Archive](https://github.com/rohaan2802/PF_Semester_1/releases/tag/v1.0)** release instead. In the folder tree they belong here:
+GitHub does not allow files bigger than 100 MB inside a repository, so two files are attached to the **[v1.0 – Semester 1 Complete Archive](https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0)** release instead. In the folder tree they belong here:
 
 | Original location | File | Size | Download |
 |-------------------|------|------|----------|
-| `Programming Fundamentals Course CS/Practice Codes/` | 50 Practice Problems in C++ Basics – C++ Programming – Jay Sir & Ravindrababu Ravula.mkv | ~822 MB | [Download](https://github.com/rohaan2802/PF_Semester_1/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
-| `Programming Fundamentals Course CS/` | Student Resources – All PF Course Material-20240406T010858Z-001.zip | ~258 MB | [Download](https://github.com/rohaan2802/PF_Semester_1/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
+| `Programming Fundamentals Course CS/Practice Codes/` | 50 Practice Problems in C++ Basics – C++ Programming – Jay Sir & Ravindrababu Ravula.mkv | ~822 MB | [Download](https://github.com/rohaan2802/PF_Repository/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
+| `Programming Fundamentals Course CS/` | Student Resources – All PF Course Material-20240406T010858Z-001.zip | ~258 MB | [Download](https://github.com/rohaan2802/PF_Repository/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
 
 ---
 
 ## Folder Structure
 
 ```
-PF_Semester_1/
+PF_Repository/
 ├── Programming Fundamentals Course CS/
 │   ├── Assignments/
 │   ├── Exams/
@@ -244,9 +244,9 @@ PF_Semester_1/
 1. **Browse online** – click any folder above; GitHub previews PDFs directly in the browser.
 2. **Clone everything:**
    ```bash
-   git clone https://github.com/rohaan2802/PF_Semester_1.git
+   git clone https://github.com/rohaan2802/PF_Repository.git
    ```
-3. **Download only what you need** – open a file and press the download button, or grab the [whole repo as ZIP](https://github.com/rohaan2802/PF_Semester_1/archive/refs/heads/main.zip).
+3. **Download only what you need** – open a file and press the download button, or grab the [whole repo as ZIP](https://github.com/rohaan2802/PF_Repository/archive/refs/heads/main.zip).
 4. **Revise by topic** – follow the lecture order 01 → 35, do the matching lab, then try the home work and quiz for that topic.
 5. **Exam prep** – the Exams folder has solved sessionals and finals; try the paper first and check the solution afterwards.
 
@@ -407,7 +407,7 @@ run.bat
 ## License
 
 The C++ code I wrote (practice codes and the final project) is under the [MIT License](LICENSE).
-Lecture slides, lab manuals, assignments and exam papers belong to their respective instructors at FAST-NUCES, and the books belong to their authors and publishers. They are shared here only for learning and revision. If you are an owner and want something removed, please open an [issue](https://github.com/rohaan2802/PF_Semester_1/issues).
+Lecture slides, lab manuals, assignments and exam papers belong to their respective instructors at FAST-NUCES, and the books belong to their authors and publishers. They are shared here only for learning and revision. If you are an owner and want something removed, please open an [issue](https://github.com/rohaan2802/PF_Repository/issues).
 
 ---
 
