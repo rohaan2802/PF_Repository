@@ -29,12 +29,11 @@
   window.addEventListener('scroll',function(){top.classList.toggle('show',window.scrollY>700)},{passive:true});
   top.addEventListener('click',function(){window.scrollTo({top:0})});
 
-  document.querySelectorAll('.code').forEach(function(pre){
-    var b=document.createElement('button');b.type='button';b.className='copy';b.textContent='Copy';b.setAttribute('aria-label','Copy command');
-    b.addEventListener('click',function(){var t=pre.querySelector('code').innerText;
-      (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied!'},function(){b.textContent='Press Ctrl+C'});
-      setTimeout(function(){b.textContent='Copy'},1600)});
-    pre.appendChild(b)});
+  document.querySelectorAll('.code-wrap').forEach(function(w){
+    var b=w.querySelector('.copy'),pre=w.querySelector('pre');
+    b.addEventListener('click',function(){var c=pre.querySelector('code');var txt=(c||pre).innerText;
+      (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){b.textContent='Copied!'},function(){b.textContent='Press Ctrl+C'});
+      setTimeout(function(){b.textContent='Copy'},1600)})});
 
   var shots=[].slice.call(document.querySelectorAll('.shot'));
   var chips=[].slice.call(document.querySelectorAll('.chip'));

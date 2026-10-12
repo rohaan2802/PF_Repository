@@ -271,3 +271,16 @@ section h2{font-size:clamp(1.4rem,1rem + 2vw,2.6rem)}
 :root:not([data-theme="dark"]) footer{border-top:2px solid #4b5563}
 :root:not([data-theme="dark"]) .brand{color:#000}
 :root:not([data-theme="dark"]) .brand-logo{background:#102a6b;color:#fff}
+
+/* Code blocks: toolbar sits outside the scrolling area */
+.code-wrap{margin:0 0 16px;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--code-bg);max-width:100%}
+.code-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 8px 6px 16px;background:#111827;border-bottom:1px solid #334155}
+.code-label{font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#e5e7eb}
+.code-wrap .copy{position:static;flex:none;font:inherit;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:700;background:#1e293b;color:#f8fafc;border:1px solid #64748b;border-radius:8px;padding:6px 14px;min-height:40px;min-width:64px;cursor:pointer}
+.code-wrap .copy:hover{background:#334155}
+.code-wrap pre.code,.code-wrap pre.tree{margin:0;border:0;border-radius:0;padding:16px 18px;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.tree-wrap{background:var(--surface)}
+.tree-wrap pre.tree{background:var(--surface)}
+:root:not([data-theme="dark"]) .code-wrap{border:2px solid #1f2937}
+:root:not([data-theme="dark"]) .tree-wrap{border:2px solid #4b5563}
+:root:not([data-theme="dark"]) .code-wrap pre.tree{border:0}
