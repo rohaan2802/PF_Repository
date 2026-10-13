@@ -1,13 +1,10 @@
-In C++, different header files share the same std namespace, but they don't define it multiple times. Instead, the std namespace is declared once, and each library adds its own functions, classes, or objects into that shared namespace.
+MANY HEADERS, ONE std NAMESPACE
 
-To illustrate this, let’s break down how it works using a dummy example. We'll create three dummy header files (header1.h, header2.h, and header3.h) that all contribute different functions or classes into the std namespace.
+- std is not redefined by each header.
+- Every header just adds its own classes / functions to the same namespace (a namespace can be opened again and extended).
 
-Dummy Example with Custom Headers Sharing the std Namespace:
-Imagine three different header files—each declaring its own functionality—but they all use the std namespace. The key thing to note is that they don't define std multiple times; instead, they all add to the same namespace.
+Dummy example: three headers adding to std
 
-header1.h: Defines a class inside the std namespace
-cpp
-Copy code
 // header1.h
 #ifndef HEADER1_H
 #define HEADER1_H
@@ -22,9 +19,7 @@ namespace std {
 }
 
 #endif // HEADER1_H
-header2.h: Defines another class inside the std namespace
-cpp
-Copy code
+
 // header2.h
 #ifndef HEADER2_H
 #define HEADER2_H
@@ -39,9 +34,7 @@ namespace std {
 }
 
 #endif // HEADER2_H
-header3.h: Defines a function inside the std namespace
-cpp
-Copy code
+
 // header3.h
 #ifndef HEADER3_H
 #define HEADER3_H
@@ -53,9 +46,9 @@ namespace std {
 }
 
 #endif // HEADER3_H
-Main Program:
-cpp
-Copy code
+
+Main program:
+
 #include "header1.h"  // Adds MyClass1 to std namespace
 #include "header2.h"  // Adds MyClass2 to std namespace
 #include "header3.h"  // Adds myFunction to std namespace
@@ -72,35 +65,18 @@ int main() {
     return 0;
 }
 
-How It Works:
-Shared std Namespace: Even though header1.h, header2.h, and header3.h are separate header files, they all add their components into the same std namespace.
+(Only for understanding - in real code, adding your own names to std is not allowed by the standard; use your own namespace.)
 
-header1.h defines MyClass1 in std.
-header2.h defines MyClass2 in std.
-header3.h defines myFunction in std.
-No Re-definition of std: The std namespace is not redefined in each header file. Instead, each header file simply adds more components (like classes or functions) to the already declared std namespace.
+How it works
+- header1.h adds MyClass1, header2.h adds MyClass2, header3.h adds myFunction - all into the same std.
+- No redefinition: each header extends the existing namespace.
+- Lookup: std::MyClass1 -> compiler searches std and finds it, whichever header it came from.
 
-Namespace Lookup: When you refer to something like std::MyClass1 in the main program, the compiler looks inside the std namespace and finds the MyClass1 class, even though it was defined in header1.h. Similarly, std::myFunction is found in the same std namespace, even though it was defined in header3.h.
+Link to the real Standard Library
+- <iostream> adds std::cout
+- <string> adds std::string
+- <iomanip> adds formatting manipulators like std::setw
+- Including a header adds its parts to the one std namespace instead of creating a new one.
 
-Explanation of How This Relates to Standard Libraries:
-In the C++ Standard Library, headers like <iostream>, <string>, and <iomanip> are conceptually similar to our custom headers in this example. They all contribute different features into the same std namespace:
-
-<iostream> defines input/output stream objects like std::cout.
-<string> defines the std::string class.
-<iomanip> defines formatting functions like std::setw.
-All these components live inside one unified std namespace, and when you include the corresponding headers, the compiler simply adds more features to the namespace, rather than redefining it.
-
-How Headers Work with Namespaces:
-When you include a header (like <iostream> or <string>), it brings in the declarations from that file and adds them to the std namespace if needed.
-The std namespace is only declared once in the Standard Library, and every component that belongs to the Standard Library is placed inside this namespace.
-Summary:
-The std namespace is declared once, and different header files (whether they are from the C++ Standard Library or custom headers) contribute various classes, functions, or objects to it.
-When you include a standard library header (like <iostream>), the components (like std::cout) are added to the existing std namespace rather than creating a new one.
-
-
-
-
-
-
-
-In C++, the keyword n
+Summary
+- std is one namespace; standard (or custom) headers each contribute classes, functions and objects to it.

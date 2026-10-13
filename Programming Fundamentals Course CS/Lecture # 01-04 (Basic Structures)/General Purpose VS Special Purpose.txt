@@ -1,3 +1,11 @@
-General-purpose programming languages, also known as high-level programming languages, are versatile and can be used to solve a wide range of programming problems. Examples of general-purpose programming languages include Java, Python, and C++. On the other hand, special-purpose programming languages are designed to solve specific types of problems and are often used in specialized fields. Examples of special-purpose programming languages include SQL for data management, HTML and CSS for web development, and assembly language for system-level programming. When choosing a programming language, it's important to consider the specific needs of your project and choose a language that is well-suited to the task at hand.
+GENERAL-PURPOSE VS SPECIAL-PURPOSE LANGUAGES
 
+General-purpose
+- Usually high-level and flexible; used for a wide range of problems.
+- e.g. Java, Python, C++
 
+Special-purpose
+- Designed for one kind of task or field.
+- e.g. SQL (data management), HTML and CSS (web pages), assembly language (low-level / system programming)
+
+Choosing a language: pick based on what the project needs.
