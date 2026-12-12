@@ -277,6 +277,8 @@ run.bat
 
 ## Screenshots
 
+Open a screenshot on the website to zoom with the controls or a two-finger pinch. While zoomed, drag the image to inspect it; reset to 100% before moving to another screenshot.
+
 ### 1. Repository Folder Structure
 
 <p align="center"><img src="assets/screenshots/01_repository_structure.png" alt="Repository Folder Structure" width="900"></p>
