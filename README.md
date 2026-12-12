@@ -20,17 +20,8 @@
 | What | Link |
 |------|------|
 | Repository | [https://github.com/rohaan2802/PF_Repository](https://github.com/rohaan2802/PF_Repository) |
-| Website (GitHub Pages) | [https://rohaan2802.github.io/PF_Repository/](https://rohaan2802.github.io/PF_Repository/) |
-| Releases page | [https://github.com/rohaan2802/PF_Repository/releases](https://github.com/rohaan2802/PF_Repository/releases) |
-| Release v1.0 – Semester 1 Complete Archive | [https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0](https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0) |
-| Download: 50 Practice Problems in C++ (video, ~822 MB) | [50-Practice-Problems-in-CPP-Basics.mkv](https://github.com/rohaan2802/PF_Repository/releases/download/v1.0/50-Practice-Problems-in-CPP-Basics.mkv) |
-| Download: Student Resources – All PF Course Material (~258 MB) | [Student-Resources-All-PF-Course-Material.zip](https://github.com/rohaan2802/PF_Repository/releases/download/v1.0/Student-Resources-All-PF-Course-Material.zip) |
-| Download whole repository (ZIP) | [main.zip](https://github.com/rohaan2802/PF_Repository/archive/refs/heads/main.zip) |
-| Course folder | [Programming Fundamentals Course CS](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS) |
-| Lab folder | [Programming Fundamentals Lab](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Lab) |
-| Final project folder | [KarachiStockMarket_PF](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Final%20Project/KarachiStockMarket_PF) |
-| Final project (standalone repo) | [rohaan2802/KarachiStockMarket_PF](https://github.com/rohaan2802/KarachiStockMarket_PF) |
-| Course outline notes | [docs/COURSE_OUTLINE.md](docs/COURSE_OUTLINE.md) |
+| GitHub Pages | [https://rohaan2802.github.io/PF_Repository/](https://rohaan2802.github.io/PF_Repository/) |
+| Release v1.0 | [https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0](https://github.com/rohaan2802/PF_Repository/releases/tag/v1.0) |
 
 ---
 
