@@ -1,0 +1,19 @@
+# Editor and Visual Studio state
+**/.vs/
+*.suo
+*.user
+*.vcxproj.user
+~$*
+
+# C++ build outputs
+**/x64/
+**/Debug/
+**/Release/
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.tlog
+*.vsidx
+*.VC.db
+*.exe

@@ -284,3 +284,24 @@ section h2{font-size:clamp(1.4rem,1rem + 2vw,2.6rem)}
 :root:not([data-theme="dark"]) .code-wrap{border:2px solid #1f2937}
 :root:not([data-theme="dark"]) .tree-wrap{border:2px solid #4b5563}
 :root:not([data-theme="dark"]) .code-wrap pre.tree{border:0}
+
+/* Keep navigation visible and anchors clear of the fixed header. */
+:root{--nav-height:clamp(64px,4.2vw,76px)}
+html{overflow-x:clip;scroll-padding-top:calc(var(--nav-height) + 12px)}
+body{overflow-x:clip;padding-top:calc(var(--nav-height) + env(safe-area-inset-top))}
+.nav{position:fixed;top:0;left:0;right:0;width:100%;z-index:100}
+.nav-inner{height:var(--nav-height)}
+.nav-links a.active{box-shadow:inset 0 -3px 0 currentColor}
+.menu-close-icon{display:none}
+.menu-btn[aria-expanded="true"] .menu-open-icon{display:none}
+.menu-btn[aria-expanded="true"] .menu-close-icon{display:block}
+@media (max-width:1279px){
+  .nav-links{top:100%;max-height:calc(100dvh - var(--nav-height) - env(safe-area-inset-top));overflow-y:auto;overscroll-behavior:contain}
+}
+@media (min-width:1280px){
+  .nav-inner{gap:8px;max-width:none;padding-inline:16px}
+  .brand{font-size:1.04rem;gap:7px}
+  .brand-logo{width:32px;height:32px;font-size:.78rem}
+  .nav-links{gap:6px;max-height:none;overflow:visible}
+  .nav-links a{font-size:clamp(1rem,.95rem + .07vw,1.1rem);padding:8px 6px;min-height:42px;white-space:nowrap}
+}

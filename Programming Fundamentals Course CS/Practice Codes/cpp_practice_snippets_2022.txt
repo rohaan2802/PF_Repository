@@ -1,0 +1,555 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+	int a,b=1;
+	cout<<"Input a number:";
+	cin>>a;
+	
+	while(b<=10)
+	{
+	cout<<a<<"x"<<b<<"="<<num1*num2<<endl;
+	b++;
+    }
+    return 0;
+}
+
+
+
+
+===================================================================
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int a;
+	a=1;
+	while(a<=10)
+	{
+		cout<<a<<"   "<<a*a<<endl;
+		a++;
+	}
+	return 0;
+}
+
+
+===================================================================
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int a,b,c;
+	b=1;
+	c=1;
+	cout<<"Enter a positive number:";
+	cin>>a;
+	
+	while(b<=a)
+	{
+		c=c*b;
+		b++;
+	}
+	cout<<"Factorial of Number is: "<<a<<"="<<c<<endl;
+	
+	return 0;
+}
+
+
+===================================================================
+
+
+#include<iostream>
+#include<conio.h>
+using namespace std;
+int main()
+{
+	int a,b,c;
+	b=1;
+	c=1;
+	char d;
+	cout<<"Enter a positive number:";
+	cin>>a;
+	
+	while(b<=a)
+	{
+		c=c*b;
+		b++;
+	}
+	
+	cout<<"The factorial of a Positive Number is: "<<a<<"="<<c<<endl;
+	do
+	{
+	cout<<"Continue?(y,n)";
+	cin>>d;
+	
+	if(d=='y')
+	{
+	cout<<"Enter a number ";
+	cin>>a;
+	a,b=1,c=1;
+	while(b<=a)
+	{
+		c=c*b;
+		b++;
+	}
+	
+	cout<<"The factorial of "<<a<<"="<<c<<endl;
+}
+	else if(d=='n')
+	{
+		cout<<"You have chosen to end the program.";
+	}
+	
+	else
+	cout<<"ERROR!";
+}
+	while(d=='y');
+	
+	return 0;
+}
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int a,b,c,d,e,f;
+	
+	cout<<"Enter a 4 digit number:";
+	cin>>a;
+	
+	b=a%10;
+	
+	c=((a-b)/10)%10;
+	
+	d=(((a-b)-(c*10))/100)%10;
+	
+	e=((a-b)-(c*10))/1000;
+	
+	f=b+c+d+e;
+	
+	cout<<e<<"+"<<d<<"+"<<c<<"+"<<b<<"="<<f<<endl;
+	return 0;
+}
+
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+
+int main()
+{
+	 int a,b,c,sum=0;
+    cout<<" Input a number of any number of digits: ";
+    cin>>a;
+    b=a;
+    while(a>0) 
+    {
+        c=a%10;
+        a=a/10;
+        sum=sum+c;
+    }
+    cout<<"The sum of digits of "<<b<<" is: "<<sum<<endl;
+}
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int a,sum,maximum_number,minimum_number;
+	maximum_number=0;
+	minimum_number=100;
+	float average,count;
+	count=1;
+	char cont='y';
+	
+	
+	
+	while(cont=='y')
+	{
+		cout<<"Enter a number: ";
+	    cin>>a;
+	
+		if(a<=minimum_number)
+		minimum_number=a;
+		if(a>maximum_number)
+		maximum_number=a;
+		
+		sum=sum+a;
+		
+		average=sum/count;
+		
+		count++;
+		
+		cout<<"maximum number="<<maximum_number<<"   "<<"minimum number="<<minimum_number<<"   "<<"Avergae"<<average<<endl;
+		
+		cout<<"Continue(y to keep going)";
+		cin>>cont;
+		
+	}
+	
+	cout<<"You chose to end the program.";
+}
+
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int num,a;
+	cout<<"Enter a number";
+	cin>>num;
+	
+	while(num>0)
+	{
+		a=num%10;
+		cout<<a;
+		num=num/10;
+		
+	}
+	return 0;
+}
+
+
+===================================================================
+
+
+#include <iostream>
+#include <iomanip>
+using namespace std;
+int main()
+{
+	int i,n;
+	float x,sum,y;
+	
+	cout<<"Enter the value for x ";
+	cin>>x;
+	
+	cout<<"Enter the value of n";
+	cin>>n;
+	
+	x=x*3.1415/100;
+	y=x;
+	sum=x;
+	
+	for(i=1;i<=n;i++)
+	{
+		y=(y*(-1)*x*x)/(2*i*(2*i*1)); 
+		sum=sum+y;
+	
+	}
+	cout<<"The value of sin("<<x<<")="<<setprecision(6)<<sum;
+	return 0;
+}
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int num;
+	cout<<endl<<endl;
+	
+	
+		cout<<"Enter your choice (1-5) to print a pattern ";
+		cout<<"Enter 6 to end ";
+		cin>>num;
+	
+	
+	  if(num==1)
+	  {	
+	for(int i=1;i<=10;i++)
+	{
+		for(int j=1;j<=i;j++)
+		{
+			cout<<"*";
+		}
+		cout<<" ";
+		cout<<endl;
+	}
+}
+
+       if (num==2)
+       {
+       	int i,j;	
+	for(i=1;i<=10;i++)
+	{
+		for(j=i;j<=10;j++)
+		{
+			cout<<"*";
+		}
+		cout<<" ";
+		cout<<endl;
+	}
+}
+
+       if(num==3)
+       {
+       	int i,j;
+	
+	for(i=10;i>=1;--i)
+	{
+		for(j=10;j>=i;--j)
+		{
+			cout<<" ";
+		}
+		for(int k=1;k<=i;k++)
+		{
+			cout<<"*";
+		}
+		cout<<endl;
+	}
+}
+   
+       if(num==4)
+       {
+       	int i,j;
+	
+	for(i=0;i<=10;i++)
+	{
+		for(j=i;j<=10;j++)
+		{
+			cout<<" ";
+		}
+		  for(int k=0;k<=i;k++)
+		  {
+				cout<<"*";
+		}
+		   cout<<endl;
+			
+		}
+
+}
+
+       if(num==5)
+       {
+	   
+	
+	for(int i=1;i<=5;i++)
+	{
+		for(int j=1;j<=(5-i);++j)
+		{
+			cout<<" ";
+		}
+		for(int j=1;j<=2*i-1;++j)
+		{
+			cout<<"*";
+		}
+		cout<<endl;
+	}
+	for(int i=4;i>=1;i--)
+	{
+		for(int j=1;j<=5-i;++j)
+		{
+			cout<<" ";
+		}
+		for(int j=1;j<=2*i-1;++j)
+		{
+			cout<<"*";
+		}
+		cout<<endl;
+	}
+}
+           if(num==6)
+           {
+           	cout<<" Program end";
+		   }
+		 
+	}
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int num,a;
+	cout<<"Enter a number";
+	cin>>num;
+	
+	while(num>0)
+	{
+		a=num%10;
+		cout<<a;
+		num=num/10;
+		
+	}
+	return 0;
+}
+
+
+===================================================================
+
+
+#include <iostream>
+#include <iomanip>
+using namespace std;
+int main()
+{
+	int i,n;
+	float x,sum,y;
+	
+	cout<<"Enter the value for x ";
+	cin>>x;
+	
+	cout<<"Enter the value of n";
+	cin>>n;
+	
+	x=x*3.1415/100;
+	y=x;
+	sum=x;
+	
+	for(i=1;i<=n;i++)
+	{
+		y=(y*(-1)*x*x)/(2*i*(2*i*1)); 
+		sum=sum+y;
+	
+	}
+	cout<<"The value of sin("<<x<<")="<<setprecision(6)<<sum;
+	return 0;
+}
+
+
+===================================================================
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+	int num;
+	cout<<endl<<endl;
+	
+	
+		cout<<"Enter your choice (1-5) to print a pattern ";
+		cout<<"Enter 6 to end ";
+		cin>>num;
+	
+	
+	  if(num==1)
+	  {	
+	for(int i=1;i<=10;i++)
+	{
+		for(int j=1;j<=i;j++)
+		{
+			cout<<"*";
+		}
+		cout<<" ";
+		cout<<endl;
+	}
+}
+
+       if (num==2)
+       {
+       	int i,j;	
+	for(i=1;i<=10;i++)
+	{
+		for(j=i;j<=10;j++)
+		{
+			cout<<"*";
+		}
+		cout<<" ";
+		cout<<endl;
+	}
+}
+
+       if(num==3)
+       {
+       	int i,j;
+	
+	for(i=10;i>=1;--i)
+	{
+		for(j=10;j>=i;--j)
+		{
+			cout<<" ";
+		}
+		for(int k=1;k<=i;k++)
+		{
+			cout<<"*";
+		}
+		cout<<endl;
+	}
+}
+   
+       if(num==4)
+       {
+       	int i,j;
+	
+	for(i=0;i<=10;i++)
+	{
+		for(j=i;j<=10;j++)
+		{
+			cout<<" ";
+		}
+		  for(int k=0;k<=i;k++)
+		  {
+				cout<<"*";
+		}
+		   cout<<endl;
+			
+		}
+
+}
+
+       if(num==5)
+       {
+	   
+	
+	for(int i=1;i<=5;i++)
+	{
+		for(int j=1;j<=(5-i);++j)
+		{
+			cout<<" ";
+		}
+		for(int j=1;j<=2*i-1;++j)
+		{
+			cout<<"*";
+		}
+		cout<<endl;
+	}
+	for(int i=4;i>=1;i--)
+	{
+		for(int j=1;j<=5-i;++j)
+		{
+			cout<<" ";
+		}
+		for(int j=1;j<=2*i-1;++j)
+		{
+			cout<<"*";
+		}
+		cout<<endl;
+	}
+}
+           if(num==6)
+           {
+           	cout<<" Program end";
+		   }
+		 
+	}
+
+
+
+===================================================================
+
+

@@ -177,7 +177,9 @@ The project's own commit history is kept in `KarachiStockMarket_PF-git-history.z
 | Book-1-CPP | – |
 | FAST Student Handbook 2022 | FAST-NUCES |
 
-**Practice Codes** (in [Practice Codes](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Practice%20Codes)): task programs (`task1.cpp` … `Task 6.cpp`), array/string programs, matrix input, largest / second-largest number, swapping, dry-run question sheets, loop exercises, and a small Visual Studio solution (`PRCTC`) kept as-is with its build files.
+**Practice Codes** (in [Practice Codes](https://github.com/rohaan2802/PF_Repository/tree/main/Programming%20Fundamentals%20Course%20CS/Practice%20Codes)): named exercises (`next_odd_number.cpp`, `rectangle_perimeter.cpp`, `number_sign_checker.cpp`), array/string programs, matrix input, largest / second-largest number, swapping, dry-run question sheets, loop exercises, and a small Visual Studio solution (`NumberToWords_VisualStudio`) with its source and build files.
+
+Practice files now have descriptive names based on their contents. A `_draft` suffix marks an unfinished classroom exercise; it should not be treated as a verified solution. The rectangle example was corrected to compute `2 * (length + width)`.
 
 ---
 
@@ -224,7 +226,7 @@ PF_Repository/
 │   ├── PF Book/
 │   ├── Practice Codes/
 │   │   ├── Practice/
-│   │   ├── PRCTC/                (Visual Studio solution)
+│   │   ├── NumberToWords_VisualStudio/  (Visual Studio solution)
 │   │   └── String & Char_Array/
 │   └── Quizes/
 ├── Programming Fundamentals Lab/
@@ -258,17 +260,19 @@ Any modern C++ compiler works (g++, clang, MSVC, Dev-C++, Code::Blocks, Visual S
 
 **g++ (Windows MinGW / Linux / macOS):**
 ```bash
-cd "Programming Fundamentals Course CS/Practice Codes/Practice"
-g++ -std=c++17 Input_Matrix.cpp -o Input_Matrix
-./Input_Matrix
+cd "Programming Fundamentals Course CS/Practice Codes"
+g++ -std=c++17 rectangle_perimeter.cpp -o rectangle_perimeter
+./rectangle_perimeter
 ```
 
-**Files ending in `.c++`** (e.g. `Swapping.c++`) are normal C++ files:
+On Windows PowerShell, use `.\rectangle_perimeter.exe` for the final command. Enter length `3` and width `4` to get perimeter `14`.
+
+**Compile a reusable function snippet** (it has no `main`, so use `-c`):
 ```bash
-g++ -x c++ Swapping.c++ -o Swapping
+g++ -std=c++17 -c Practice/matrix_input_function.cpp -o matrix_input_function.o
 ```
 
-**Visual Studio:** open `Practice Codes/PRCTC/Project1.sln` and press **Ctrl + F5**.
+**Visual Studio:** open `Practice Codes/NumberToWords_VisualStudio/NumberToWords.sln` and press **Ctrl + F5**.
 
 **Final project (Windows):**
 ```bat
