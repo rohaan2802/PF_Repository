@@ -63,9 +63,10 @@
   q.addEventListener('input',filter);
 
   var lb=document.getElementById('lightbox'),lbViewport=lb.querySelector('.lb-viewport'),lbImg=lbViewport.querySelector('img');
+  var loadingStatus=lb.querySelector('.lb-loading');
   var lbCap=lb.querySelector('p'),prevBtn=lb.querySelector('.prev'),nextBtn=lb.querySelector('.next');
   var zoomIn=lb.querySelector('.zoom-in'),zoomOut=lb.querySelector('.zoom-out'),zoomReset=lb.querySelector('.zoom-reset');
-  var idx=0,lastFocus=null,zoom=1;
+  var idx=0,lastFocus=null,zoom=1,loadRequest=0,priorBodyOverflow='';
   function visible(){return shots.filter(function(s){return !s.classList.contains('hide')})}
   function zoomControls(){
     zoomReset.textContent=Math.round(zoom*100)+'%';
@@ -73,24 +74,40 @@
     prevBtn.disabled=nextBtn.disabled=zoom>1.001;
   }
   function renderZoom(center){
-    if(!lb.classList.contains('open')||!lbImg.naturalWidth||!lbViewport.clientWidth)return;
+    if(!lb.classList.contains('open')||!lbImg.naturalWidth||!lbViewport.clientWidth||!lbViewport.clientHeight)return false;
     var fit=Math.min(lbViewport.clientWidth/lbImg.naturalWidth,lbViewport.clientHeight/lbImg.naturalHeight,1);
     lbViewport.classList.toggle('zoomed',zoom>1.001);
     lbImg.style.width=Math.round(lbImg.naturalWidth*fit*zoom)+'px';
     lbImg.style.height=Math.round(lbImg.naturalHeight*fit*zoom)+'px';
     if(center)requestAnimationFrame(function(){lbViewport.scrollLeft=(lbViewport.scrollWidth-lbViewport.clientWidth)/2;lbViewport.scrollTop=(lbViewport.scrollHeight-lbViewport.clientHeight)/2});
+    return true;
   }
   function setZoom(value,center){zoom=Math.min(3,Math.max(1,value));zoomControls();renderZoom(center!==false)}
+  function revealWhenReady(request,attempt){
+    requestAnimationFrame(function(){
+      if(request!==loadRequest||!lb.classList.contains('open'))return;
+      if(renderZoom(true))lb.classList.remove('loading');
+      else if(attempt<8)revealWhenReady(request,attempt+1);
+      else loadingStatus.textContent='This screenshot could not be displayed.';
+    });
+  }
   function show(i){var v=visible();if(!v.length)return;idx=(i+v.length)%v.length;var s=v[idx],im=s.querySelector('img');
+    var request=++loadRequest;lb.classList.add('loading');loadingStatus.textContent='Loading screenshot…';
     zoom=1;zoomControls();lbViewport.classList.remove('zoomed');lbViewport.scrollLeft=lbViewport.scrollTop=0;
     lbImg.style.width=lbImg.style.height='';lbImg.src=s.dataset.full;lbImg.alt=im.alt;
     lbCap.textContent=(idx+1)+' / '+v.length+' — '+s.querySelector('figcaption').firstChild.textContent.trim();
-    if(lbImg.complete)renderZoom(true);
+    var ready=typeof lbImg.decode==='function'?lbImg.decode():new Promise(function(resolve,reject){
+      if(lbImg.complete&&lbImg.naturalWidth)resolve();
+      else{lbImg.addEventListener('load',resolve,{once:true});lbImg.addEventListener('error',reject,{once:true})}
+    });
+    ready.then(function(){revealWhenReady(request,0)}).catch(function(){if(request===loadRequest&&lb.classList.contains('open'))loadingStatus.textContent='This screenshot could not be loaded.'});
   }
-  function open(s){lastFocus=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';show(visible().indexOf(s));lb.querySelector('.close').focus()}
-  function close(){lb.classList.remove('open');document.body.style.overflow='';zoom=1;zoomControls();if(lastFocus)lastFocus.focus()}
-  lbImg.addEventListener('load',function(){renderZoom(true)});
-  window.addEventListener('resize',function(){if(lb.classList.contains('open'))renderZoom(false)});
+  function open(s){lastFocus=document.activeElement;priorBodyOverflow=document.body.style.overflow;lb.classList.add('open');document.body.style.overflow='hidden';show(visible().indexOf(s));lb.querySelector('.close').focus()}
+  function close(){loadRequest++;lb.classList.remove('open','loading');document.body.style.overflow=priorBodyOverflow;zoom=1;zoomControls();if(lastFocus)lastFocus.focus()}
+  function resizeViewer(){if(lb.classList.contains('open')&&!lb.classList.contains('loading'))renderZoom(false)}
+  window.addEventListener('resize',resizeViewer);
+  if(window.visualViewport)window.visualViewport.addEventListener('resize',resizeViewer);
+  if('ResizeObserver' in window)new ResizeObserver(resizeViewer).observe(lbViewport);
   shots.forEach(function(s){s.querySelector('button').addEventListener('click',function(){open(s)})});
   lb.querySelector('.close').addEventListener('click',close);
   prevBtn.addEventListener('click',function(){if(zoom<=1.001)show(idx-1)});
