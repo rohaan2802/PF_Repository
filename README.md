@@ -281,123 +281,123 @@ Open a screenshot on the website to zoom with the controls or a two-finger pinch
 
 ### 1. Repository Folder Structure
 
-<p align="center"><img src="assets/screenshots/01_repository_structure.png" alt="Repository Folder Structure" width="900"></p>
+<p align="left"><img src="assets/screenshots/01_repository_structure.png" alt="Repository Folder Structure" width="900"></p>
 
 ### 2. Lecture 01 – Computer Components
 
-<p align="center"><img src="assets/screenshots/02_lecture01_computer_components.png" alt="Lecture 01 – Computer Components" width="900"></p>
+<p align="left"><img src="assets/screenshots/02_lecture01_computer_components.png" alt="Lecture 01 – Computer Components" width="900"></p>
 
 ### 3. Lecture 03 – Problem Solving: Algorithm to C++ Code
 
-<p align="center"><img src="assets/screenshots/03_lecture03_problem_solving_code.png" alt="Lecture 03 – Problem Solving: Algorithm to C++ Code" width="900"></p>
+<p align="left"><img src="assets/screenshots/03_lecture03_problem_solving_code.png" alt="Lecture 03 – Problem Solving: Algorithm to C++ Code" width="900"></p>
 
 ### 4. Lecture 04 – First C++ Program and Its Output
 
-<p align="center"><img src="assets/screenshots/04_lecture04_first_cpp_program.png" alt="Lecture 04 – First C++ Program and Its Output" width="900"></p>
+<p align="left"><img src="assets/screenshots/04_lecture04_first_cpp_program.png" alt="Lecture 04 – First C++ Program and Its Output" width="900"></p>
 
 ### 5. Lecture 05 – Integer Data Types in C++
 
-<p align="center"><img src="assets/screenshots/05_lecture05_integer_data_types.png" alt="Lecture 05 – Integer Data Types in C++" width="900"></p>
+<p align="left"><img src="assets/screenshots/05_lecture05_integer_data_types.png" alt="Lecture 05 – Integer Data Types in C++" width="900"></p>
 
 ### 6. Lecture 06 – Input/Output: Addition Program with cin and cout
 
-<p align="center"><img src="assets/screenshots/06_lecture06_input_output_program.png" alt="Lecture 06 – Input/Output: Addition Program with cin and cout" width="900"></p>
+<p align="left"><img src="assets/screenshots/06_lecture06_input_output_program.png" alt="Lecture 06 – Input/Output: Addition Program with cin and cout" width="900"></p>
 
 ### 7. Lecture 09 – Relational and Logical Expressions
 
-<p align="center"><img src="assets/screenshots/07_lecture09_logical_expressions.png" alt="Lecture 09 – Relational and Logical Expressions" width="900"></p>
+<p align="left"><img src="assets/screenshots/07_lecture09_logical_expressions.png" alt="Lecture 09 – Relational and Logical Expressions" width="900"></p>
 
 ### 8. Lecture 10 – Selection Structure (if) Example
 
-<p align="center"><img src="assets/screenshots/08_lecture10_if_else_example.png" alt="Lecture 10 – Selection Structure (if) Example" width="900"></p>
+<p align="left"><img src="assets/screenshots/08_lecture10_if_else_example.png" alt="Lecture 10 – Selection Structure (if) Example" width="900"></p>
 
 ### 9. Lecture 11 – Switch Statement Example
 
-<p align="center"><img src="assets/screenshots/09_lecture11_switch_statement.png" alt="Lecture 11 – Switch Statement Example" width="900"></p>
+<p align="left"><img src="assets/screenshots/09_lecture11_switch_statement.png" alt="Lecture 11 – Switch Statement Example" width="900"></p>
 
 ### 10. Lecture 12 – while Loop with Formatted Output
 
-<p align="center"><img src="assets/screenshots/10_lecture12_while_loop.png" alt="Lecture 12 – while Loop with Formatted Output" width="900"></p>
+<p align="left"><img src="assets/screenshots/10_lecture12_while_loop.png" alt="Lecture 12 – while Loop with Formatted Output" width="900"></p>
 
 ### 11. Lecture 13 – Nested Loops
 
-<p align="center"><img src="assets/screenshots/11_lecture13_nested_loops.png" alt="Lecture 13 – Nested Loops" width="900"></p>
+<p align="left"><img src="assets/screenshots/11_lecture13_nested_loops.png" alt="Lecture 13 – Nested Loops" width="900"></p>
 
 ### 12. Lecture 14 – Decimal to Binary Conversion
 
-<p align="center"><img src="assets/screenshots/12_lecture14_decimal_to_binary.png" alt="Lecture 14 – Decimal to Binary Conversion" width="900"></p>
+<p align="left"><img src="assets/screenshots/12_lecture14_decimal_to_binary.png" alt="Lecture 14 – Decimal to Binary Conversion" width="900"></p>
 
 ### 13. Lecture 19 – User-Defined Functions
 
-<p align="center"><img src="assets/screenshots/13_lecture19_user_defined_functions.png" alt="Lecture 19 – User-Defined Functions" width="900"></p>
+<p align="left"><img src="assets/screenshots/13_lecture19_user_defined_functions.png" alt="Lecture 19 – User-Defined Functions" width="900"></p>
 
 ### 14. Lecture 21 – Pass by Reference
 
-<p align="center"><img src="assets/screenshots/14_lecture21_pass_by_reference.png" alt="Lecture 21 – Pass by Reference" width="900"></p>
+<p align="left"><img src="assets/screenshots/14_lecture21_pass_by_reference.png" alt="Lecture 21 – Pass by Reference" width="900"></p>
 
 ### 15. Lecture 22 – Array Initialization
 
-<p align="center"><img src="assets/screenshots/15_lecture22_array_initialization.png" alt="Lecture 22 – Array Initialization" width="900"></p>
+<p align="left"><img src="assets/screenshots/15_lecture22_array_initialization.png" alt="Lecture 22 – Array Initialization" width="900"></p>
 
 ### 16. Lecture 26 – Two-Dimensional Arrays
 
-<p align="center"><img src="assets/screenshots/16_lecture26_2d_arrays.png" alt="Lecture 26 – Two-Dimensional Arrays" width="900"></p>
+<p align="left"><img src="assets/screenshots/16_lecture26_2d_arrays.png" alt="Lecture 26 – Two-Dimensional Arrays" width="900"></p>
 
 ### 17. Lecture 27 – Character Arrays as Strings
 
-<p align="center"><img src="assets/screenshots/17_lecture27_character_arrays.png" alt="Lecture 27 – Character Arrays as Strings" width="900"></p>
+<p align="left"><img src="assets/screenshots/17_lecture27_character_arrays.png" alt="Lecture 27 – Character Arrays as Strings" width="900"></p>
 
 ### 18. Lecture 28 – File Handling with fstream
 
-<p align="center"><img src="assets/screenshots/18_lecture28_file_handling.png" alt="Lecture 28 – File Handling with fstream" width="900"></p>
+<p align="left"><img src="assets/screenshots/18_lecture28_file_handling.png" alt="Lecture 28 – File Handling with fstream" width="900"></p>
 
 ### 19. Lecture 29 – Pointers: & and * Operators
 
-<p align="center"><img src="assets/screenshots/19_lecture29_pointers.png" alt="Lecture 29 – Pointers: & and * Operators" width="900"></p>
+<p align="left"><img src="assets/screenshots/19_lecture29_pointers.png" alt="Lecture 29 – Pointers: & and * Operators" width="900"></p>
 
 ### 20. Lecture 31 – Dynamic Memory with new and delete
 
-<p align="center"><img src="assets/screenshots/20_lecture31_dynamic_memory.png" alt="Lecture 31 – Dynamic Memory with new and delete" width="900"></p>
+<p align="left"><img src="assets/screenshots/20_lecture31_dynamic_memory.png" alt="Lecture 31 – Dynamic Memory with new and delete" width="900"></p>
 
 ### 21. Assignment 3 – Solved Task (Reverse a Number)
 
-<p align="center"><img src="assets/screenshots/21_assignment03_solution.png" alt="Assignment 3 – Solved Task (Reverse a Number)" width="900"></p>
+<p align="left"><img src="assets/screenshots/21_assignment03_solution.png" alt="Assignment 3 – Solved Task (Reverse a Number)" width="900"></p>
 
 ### 22. Sessional 1 – Solved Error-Finding Question
 
-<p align="center"><img src="assets/screenshots/22_sessional1_solved_paper.png" alt="Sessional 1 – Solved Error-Finding Question" width="900"></p>
+<p align="left"><img src="assets/screenshots/22_sessional1_solved_paper.png" alt="Sessional 1 – Solved Error-Finding Question" width="900"></p>
 
 ### 23. Final Exam – Solved Array Output Questions
 
-<p align="center"><img src="assets/screenshots/23_final_exam_solution.png" alt="Final Exam – Solved Array Output Questions" width="900"></p>
+<p align="left"><img src="assets/screenshots/23_final_exam_solution.png" alt="Final Exam – Solved Array Output Questions" width="900"></p>
 
 ### 24. Final Project – Karachi Stock Market Specification
 
-<p align="center"><img src="assets/screenshots/24_final_project_statement.png" alt="Final Project – Karachi Stock Market Specification" width="900"></p>
+<p align="left"><img src="assets/screenshots/24_final_project_statement.png" alt="Final Project – Karachi Stock Market Specification" width="900"></p>
 
 ### 25. Final Project – Live Market Screen
 
-<p align="center"><img src="assets/screenshots/25_final_project_live_market.png" alt="Final Project – Live Market Screen" width="900"></p>
+<p align="left"><img src="assets/screenshots/25_final_project_live_market.png" alt="Final Project – Live Market Screen" width="900"></p>
 
 ### 26. Final Project – Price Refresh Logic (Source Code)
 
-<p align="center"><img src="assets/screenshots/26_final_project_source_code.png" alt="Final Project – Price Refresh Logic (Source Code)" width="900"></p>
+<p align="left"><img src="assets/screenshots/26_final_project_source_code.png" alt="Final Project – Price Refresh Logic (Source Code)" width="900"></p>
 
 ### 27. Lab 11 – Linear Search in an Array
 
-<p align="center"><img src="assets/screenshots/27_lab11_arrays.png" alt="Lab 11 – Linear Search in an Array" width="900"></p>
+<p align="left"><img src="assets/screenshots/27_lab11_arrays.png" alt="Lab 11 – Linear Search in an Array" width="900"></p>
 
 ### 28. Reference Book – C++ Programming by D. S. Malik
 
-<p align="center"><img src="assets/screenshots/28_book_malik_cpp.jpg" alt="Reference Book – C++ Programming by D. S. Malik" width="900"></p>
+<p align="left"><img src="assets/screenshots/28_book_malik_cpp.jpg" alt="Reference Book – C++ Programming by D. S. Malik" width="900"></p>
 
 ### 29. Practice Code – Matrix Input Function
 
-<p align="center"><img src="assets/screenshots/29_practice_code_matrix_input.png" alt="Practice Code – Matrix Input Function" width="900"></p>
+<p align="left"><img src="assets/screenshots/29_practice_code_matrix_input.png" alt="Practice Code – Matrix Input Function" width="900"></p>
 
 ### 30. Practice Program – Compiled and Running in the Terminal
 
-<p align="center"><img src="assets/screenshots/30_practice_program_console_output.png" alt="Practice Program – Compiled and Running in the Terminal" width="900"></p>
+<p align="left"><img src="assets/screenshots/30_practice_program_console_output.png" alt="Practice Program – Compiled and Running in the Terminal" width="900"></p>
 
 ---
 
